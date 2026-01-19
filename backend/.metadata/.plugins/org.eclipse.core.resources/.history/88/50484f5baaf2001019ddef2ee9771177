@@ -1,0 +1,23 @@
+package com.teamtaskmanager.teamtask.repository;
+
+import com.teamtaskmanager.teamtask.entity.Task;
+import com.teamtaskmanager.teamtask.entity.TaskStatus;
+import com.teamtaskmanager.teamtask.entity.Severity;
+import org.springframework.data.domain.Page;
+import org.springframework.data.domain.Pageable;
+import org.springframework.data.jpa.repository.JpaRepository;
+
+import java.util.List;
+
+public interface TaskRepository extends JpaRepository<Task, Long> {
+
+    // Pagination & sorting
+    Page<Task> findAll(Pageable pageable);
+
+    // Filtering
+    List<Task> findByStatus(TaskStatus status);
+
+    List<Task> findBySeverity(Severity severity);
+
+    List<Task> findByTeam(String team);
+}

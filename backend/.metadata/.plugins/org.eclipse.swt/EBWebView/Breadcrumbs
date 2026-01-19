@@ -1,0 +1,52 @@
+0:24:38 Microsoft.UnloadController.TabStripEmpty
+0:24:38 Microsoft.UnloadController.IsUnclosableApp_IsNotWebApp
+0:24:38 Microsoft.UnloadController.HasCompletedUnloadProcessing_True
+0:24:38 Microsoft.Shutdown.OnWindowClosing
+0:24:38 Microsoft.UnloadController.IsUnclosableApp_IsNotWebApp
+0:24:38 Microsoft.UnloadController.HasCompletedUnloadProcessing_True
+0:24:38 Microsoft.Shutdown.OnWindowClosingPostClearBrowsingData_NoBrowsingDataCleared
+0:24:38 Widget Closed: BrowserWidget
+0:24:38 Microsoft.UnloadController.HasCompletedUnloadProcessing_True
+0:24:38 Microsoft.Shutdown.OnWindowClosing
+0:24:38 Microsoft.Shutdown.OnWindowClosing_DeleteScheduled
+0:24:38 Microsoft.Browser_Removed
+0:24:41 Microsoft.NewBrowser_Popup
+0:24:41 Microsoft.BrowserList.AddBrowser
+0:24:41 Browser11 Insert active Tab11 at 0
+0:24:41 Tab11 StartNav65 #auto_toplevel
+0:24:41 Tab11 StartNav66 #typed
+0:24:41 Tab11 FinishNav65
+0:24:41 Tab11 PageLoad
+0:24:41 Tab11 FinishNav66
+0:24:41 Tab11 PageLoad
+0:24:41 Tab11 StartNav67 #typed
+0:24:41 Tab11 FinishNav67
+0:24:41 Tab11 PageLoad
+0:24:48 Tab11 StartNav68 #typed
+0:24:48 Tab11 FinishNav68
+0:24:48 Tab11 PageLoad
+0:25:47 Tab11 StartNav69 #typed
+0:25:47 Tab11 FinishNav69
+0:25:47 Tab11 PageLoad
+0:25:49 Tab11 StartNav70 #typed
+0:25:49 Tab11 FinishNav70
+0:25:49 Tab11 PageLoad
+0:25:50 Tab11 StartNav71 #typed
+0:25:50 Tab11 FinishNav71
+0:25:50 Tab11 PageLoad
+0:25:52 Tab11 StartNav72 #typed
+0:25:52 Tab11 FinishNav72
+0:25:52 Tab11 PageLoad
+0:31:18 Tab11 StartNav73 #typed
+0:31:18 Tab11 FinishNav73
+0:31:18 Tab11 PageLoad
+0:31:23 Tab11 StartNav74 #typed
+0:31:23 Tab11 FinishNav74
+0:31:23 Tab11 PageLoad
+0:31:25 Tab11 StartNav75 #typed
+0:31:25 Tab11 FinishNav75
+0:31:25 Tab11 PageLoad
+0:32:22 Tab11 StartNav76 #typed
+0:32:22 Tab11 FinishNav76
+0:32:22 Tab11 PageLoad
+0:35:52 Microsoft.UnloadController.IsUnclosableApp_IsNotWebApp

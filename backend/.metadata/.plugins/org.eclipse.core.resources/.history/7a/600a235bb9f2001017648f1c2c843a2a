@@ -1,0 +1,5 @@
+package com.teamtaskmanager.teamtask.service;
+
+public class UserServiceImpl {
+
+}

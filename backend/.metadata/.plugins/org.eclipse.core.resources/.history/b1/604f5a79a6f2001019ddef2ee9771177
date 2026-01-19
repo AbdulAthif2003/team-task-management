@@ -1,0 +1,15 @@
+package com.teamtaskmanager.teamtask.service;
+
+import com.teamtaskmanager.teamtask.entity.Task;
+import java.util.List;
+
+public interface TaskService {
+
+    Task createTask(Task task);
+
+    List<Task> getAllTasks();
+
+    Task updateTask(Long id, Task task);
+
+    void deleteTask(Long id);
+}

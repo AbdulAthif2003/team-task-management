@@ -1,0 +1,5 @@
+package com.teamtaskmanager.teamtask.controller;
+
+public class TaskController {
+
+}

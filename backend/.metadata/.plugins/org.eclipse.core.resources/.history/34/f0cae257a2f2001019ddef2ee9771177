@@ -1,0 +1,5 @@
+package com.teamtaskmanager.teamtask.security;
+
+public class SecurityConfig {
+
+}
